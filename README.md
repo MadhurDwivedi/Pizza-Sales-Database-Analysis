@@ -1,4 +1,5 @@
 # 🍕 Pizza Store Revenue & Sales SQL Analysis
+![Background Image](https://github.com/MadhurDwivedi/Pizza_Store_Revenue_Sales_SQL_Analysis/blob/main/Background%20Image.png)
 ## 📌 Project Objective
 The objective of this project is to analyze pizza store sales and revenue data using SQL to understand ordering patterns, customer demand, revenue contribution, and time-based sales trends.
 
